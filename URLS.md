@@ -76,6 +76,7 @@ Generado automaticamente. URL principal: `https://assets.mysoc.cl/`
 | `icons/slides.png` | 0.3K | https://assets.mysoc.cl/icons/slides.png |
 | `icons/tipos/ap.png` | 11K | https://assets.mysoc.cl/icons/tipos/ap.png |
 | `icons/tipos/cloud.png` | 4.4K | https://assets.mysoc.cl/icons/tipos/cloud.png |
+| `icons/tipos/cloudways.png` | 4.3K | https://assets.mysoc.cl/icons/tipos/cloudways.png |
 | `icons/tipos/dvr.png` | 15K | https://assets.mysoc.cl/icons/tipos/dvr.png |
 | `icons/tipos/nas.png` | 8.1K | https://assets.mysoc.cl/icons/tipos/nas.png |
 | `icons/tipos/servidor.png` | 13K | https://assets.mysoc.cl/icons/tipos/servidor.png |
